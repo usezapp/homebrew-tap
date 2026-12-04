@@ -7,6 +7,8 @@ Downloads and the Homebrew tap for Zapp Desktop.
 macOS (Homebrew):
 
 ```sh
+brew tap usezapp/tap
+brew trust usezapp/tap
 brew install --cask usezapp/tap/zapp
 ```
 

@@ -8,12 +8,14 @@ cask "zapp" do
   url "https://github.com/usezapp/homebrew-tap/releases/download/v#{version}/Zapp_#{version}_#{arch}.dmg"
   name "Zapp"
   desc "Bug reports with screen recordings and diagnostic logs"
-  homepage "https://usezapp.app"
+  homepage "https://usezapp.app/"
 
   livecheck do
     url :url
     strategy :github_latest
   end
+
+  depends_on :macos
 
   app "Zapp.app"
 
